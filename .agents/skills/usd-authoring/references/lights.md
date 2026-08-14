@@ -14,7 +14,7 @@
 | `isLight(prim)` | True if `UsdLuxLightAPI` is applied. |
 | `getLightAttr(defaultAttr)` | Returns the "correct" attribute — the new `inputs:` form when authored, otherwise the legacy form. Pass the schema accessor's result (e.g. `UsdLuxRectLight.GetIntensityAttr()`). |
 
-Dome `textureFormat` tokens: `automatic` (detect from file), `latlong` (latitude X / longitude Y), `mirroredBall` (sphere reflection, orthogonal), `angular` (radial-linear, better edge sampling), `cubeMapVerticalCross` (mapped via `automatic`).
+Dome `textureFormat` tokens: `automatic` (detect from file), `latlong` (longitude X / latitude Y), `mirroredBall` (sphere reflection, orthogonal), `angular` (radial-linear, better edge sampling), `cubeMapVerticalCross` (mapped via `automatic`).
 
 ## Pole-axis caveat
 
